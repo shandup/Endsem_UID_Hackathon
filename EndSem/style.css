@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    /* Full page background image with a fallback dark overlay */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('../Images/banner.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    line-height: 1.6;
+    color: white; 
+}
+
+/* Explicitly target text color inside white/light containers */
+.container, 
+.announcement, 
+.datetime, 
+#participantList div, 
+#feedbackList div {
+    color: #333333; 
+}
+
+header h2 {
+    text-align: center;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-links li {
+    margin: 10px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: white;
+    color: #0d47a1;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+.banner {
+    /* Updated path format to step out of a CSS folder structure safely */
+    background-image: url('../Images/banner.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-text {
+    background: rgba(0, 0, 0, 0.6); 
+    color: white; 
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.95); /* Slight transparency lets the body image peek through subtly */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background: #1976d2;
+    color: white;
+}
+
+form input,
+form select,
+form textarea {
+    color: #333333;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+textarea {
+    grid-column: span 2;
+    height: 100px;
+}
+
+button {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+.success {
+    color: green;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+}
+
+#participantList div,
+#feedbackList div {
+    background: #e3f2fd;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.announcement {
+    margin-top: 20px;
+    background: #fff3cd;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.datetime {
+    margin-top: 20px;
+    background: #d1ecf1;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+@media(max-width: 768px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+    textarea {
+        grid-column: span 1;
+    }
+    table {
+        font-size: 12px;
+    }
+    .banner {
+        height: 250px;
+    }
+}

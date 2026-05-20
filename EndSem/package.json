@@ -1,0 +1,16 @@
+{
+  "name": "ambitious-alarm-pull-inge6",
+  "productName": "ambitious-alarm-pull-inge6",
+  "description": "My Electron application description",
+  "keywords": [],
+  "main": "./main.js",
+  "version": "1.0.0",
+  "author": "year1",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "43.0.0-alpha.4"
+  }
+}

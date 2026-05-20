@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Campus Sports Meet 2026</h1>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sports.html">Sports Events</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="container">
+
+    <h2>Sports Events</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Event ID</th>
+                <th>Event Name</th>
+                <th>Category</th>
+                <th>Date & Time</th>
+                <th>Venue</th>
+                <th>Fee</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>E101</td>
+                <td>Football</td>
+                <td>Team</td>
+                <td>12 Mar 2026</td>
+                <td>Main Ground</td>
+                <td>₹200</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>E102</td>
+                <td>Cricket</td>
+                <td>Team</td>
+                <td>13 Mar 2026</td>
+                <td>Cricket Stadium</td>
+                <td>₹300</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>E103</td>
+                <td>Badminton</td>
+                <td>Individual</td>
+                <td>14 Mar 2026</td>
+                <td>Indoor Court</td>
+                <td>₹100</td>
+                <td>Closed</td>
+            </tr>
+
+            <tr>
+                <td>E104</td>
+                <td>Basketball</td>
+                <td>Team</td>
+                <td>15 Mar 2026</td>
+                <td>Basketball Court</td>
+                <td>₹250</td>
+                <td>Open</td>
+            </tr>
+
+            <tr>
+                <td>E105</td>
+                <td>Chess</td>
+                <td>Individual</td>
+                <td>16 Mar 2026</td>
+                <td>Seminar Hall</td>
+                <td>₹50</td>
+                <td>Open</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Participation Form</h2>
+
+    <form id="sportsForm">
+
+        <input type="text" id="studentName" placeholder="Student Name">
+
+        <input type="text" id="regNo" placeholder="Registration Number">
+
+        <input type="email" id="email" placeholder="Email ID">
+
+        <input type="text" id="mobile" placeholder="Mobile Number">
+
+        <input type="text" id="department" placeholder="Department">
+
+        <select id="year">
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <select id="event">
+            <option value="">Select Event</option>
+            <option value="Football">Football</option>
+            <option value="Cricket">Cricket</option>
+            <option value="Badminton">Badminton</option>
+            <option value="Basketball">Basketball</option>
+            <option value="Chess">Chess</option>
+        </select>
+
+        <select id="participationType">
+            <option value="">Participation Type</option>
+            <option value="Individual">Individual</option>
+            <option value="Team">Team</option>
+        </select>
+
+        <input type="text" id="teamName" placeholder="Team Name">
+
+        <input type="number" id="teamMembers" placeholder="No. of Team Members">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p class="success" id="successMsg"></p>
+
+    <h3>Total Participants: <span id="count">0</span></h3>
+
+    <div id="participantList"></div>
+
+</section>
+
+<footer>
+    <p>Department of Physical Education</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
